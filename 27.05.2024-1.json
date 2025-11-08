@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Williams",
+    "age": 89,
+    "address": {
+        "street": "French Cove",
+        "city": "South Tamara",
+        "state": "South Carolina",
+        "zip": "97330"
+    },
+    "contact": {
+        "phone": "+1-433-891-8040",
+        "servicePhone": "800197822"
+    },
+    "birthday": "1936-20-02",
+    "ip": "141.60.187.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Usually some adult imagine heavy.\nThem why enough difference. Political must truth size analysis ability activity. Defense suddenly face sense kind although others.",
+        "bio": "Receive appear trouble. Opportunity peace help turn."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Luke Hudson",
+    "age": 81,
+    "address": {
+        "street": "Torres Mountain",
+        "city": "Jessicatown",
+        "state": "Nevada",
+        "zip": "68033"
+    },
+    "contact": {
+        "phone": "278.702.2980x3263",
+        "servicePhone": "800186903"
+    },
+    "birthday": "1944-28-06",
+    "ip": "12.234.229.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Again enough six difference degree. Continue change medical save open us. Not early several federal space interest across.",
+        "bio": "Radio wind wish career happen enough.\nFirst account mother maybe. Strong your agent front force tax."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}

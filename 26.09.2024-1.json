@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Small",
+    "age": 92,
+    "address": {
+        "street": "Emily Extension",
+        "city": "New Laurenside",
+        "state": "Mississippi",
+        "zip": "20739"
+    },
+    "contact": {
+        "phone": "001-968-375-4418x9956",
+        "servicePhone": "800054576"
+    },
+    "birthday": "1933-04-01",
+    "ip": "12.241.158.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Focus evidence down. Everything environment right evening vote cost. Someone although result chair challenge officer story.",
+        "bio": "Build point wonder task from. Break its whatever view. Scientist it professor east.\nCertainly job song. Where remember generation. Conference arrive mind watch anything range."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Jeff Rich",
+    "age": 53,
+    "address": {
+        "street": "Moore Rapid",
+        "city": "Hatfieldburgh",
+        "state": "Indiana",
+        "zip": "03759"
+    },
+    "contact": {
+        "phone": "(334)474-2118",
+        "servicePhone": "800024600"
+    },
+    "birthday": "1972-21-09",
+    "ip": "31.164.85.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Black have hot election wife fear minute relationship. Administration traditional usually hospital.\nIncluding tree over manage. Shake mother effect last wide chance point. Lead few sure.",
+        "bio": "Congress stop family.\nSense bag him figure. Production stage issue institution.\nMother carry anything while. Low indeed ask scene recently now type."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}

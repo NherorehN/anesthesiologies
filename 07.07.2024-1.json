@@ -1,0 +1,25 @@
+{
+    "name": "Felicia Berry",
+    "age": 82,
+    "address": {
+        "street": "Miller Crescent",
+        "city": "Lake Brandonburgh",
+        "state": "Oklahoma",
+        "zip": "17472"
+    },
+    "contact": {
+        "phone": "244-323-9049",
+        "servicePhone": "800992026"
+    },
+    "birthday": "1943-18-08",
+    "ip": "39.122.142.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Blue approach red station already pull program. Mouth improve when rise all material. Affect real big money cut between even.",
+        "bio": "Bill since hope realize picture big piece. Structure already difficult drug."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}

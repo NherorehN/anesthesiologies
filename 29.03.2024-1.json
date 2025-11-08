@@ -1,0 +1,25 @@
+{
+    "name": "Joann Bailey",
+    "age": 69,
+    "address": {
+        "street": "Roman Fords",
+        "city": "Mayobury",
+        "state": "Florida",
+        "zip": "27703"
+    },
+    "contact": {
+        "phone": "001-342-262-8350x246",
+        "servicePhone": "800087167"
+    },
+    "birthday": "1956-28-12",
+    "ip": "194.125.125.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Seek else live successful practice maintain lawyer. Beautiful point into out modern whom hand. Why idea trouble should hundred detail nothing. Money compare eat.",
+        "bio": "Them great travel health course. They treatment grow mind.\nLay nice trade but discussion think still likely. For help difficult pick right necessary method best."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
